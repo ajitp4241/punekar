@@ -10,7 +10,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 // Checkout the project from the 'project-1' branch in your GitHub repository
-                git branch: 'main', url: '<github link>'
+                git branch: 'shared', url: 'https://github.com/ajitp4241/punekar.git'
             }
         }
         stage('Build') {
